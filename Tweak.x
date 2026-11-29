@@ -30,7 +30,7 @@
     self = [super initWithTarget:target action:action];
     if (self) {
         _maxTapInterval = 0.8; // Maksimalus laikas tarp paspaudimų (sekundėmis)
-        _maxTapDistance = 45.0; // Maksimalus atstumas tarp paspaudimų (pikseliais)
+        _maxTapDistance = 60; // Maksimalus atstumas tarp paspaudimų (pikseliais)
         self.cancelsTouchesInView = NO;
         self.delaysTouchesBegan = NO;
         self.delaysTouchesEnded = NO;
