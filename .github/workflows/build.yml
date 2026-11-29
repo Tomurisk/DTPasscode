@@ -46,5 +46,5 @@ jobs:
         uses: softprops/action-gh-release@master
         with:
           tag_name: v1.0.${{ github.run_number }}
-          name: DockZero v1.0.${{ github.run_number }}
+          name: DTPasscode v1.0.${{ github.run_number }}
           files: packages/*_iphoneos-arm64.deb
