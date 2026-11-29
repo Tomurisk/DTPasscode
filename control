@@ -2,7 +2,7 @@ Package: eu.tomurisk.dtpasscode
 Name: DTPasscode
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Description: Removes the bottom keyboard bar containing the globe and microphone.
+Description: Double-tapping opens up passcode screen
 Maintainer: Tomurisk
 Author: Tomurisk
 Section: Tweaks
