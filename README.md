@@ -7,7 +7,6 @@ A lightweight jailbreak tweak for iOS that allows you to unlock your device or b
 * **Slow Double-Tap to Unlock:** Double-tap anywhere on the Lock Screen (`CSMainPageView`) to trigger the unlock flow or bring up the passcode view without needing to swipe up or press the Home button.
 * **Custom Forgiving Gesture Recognizer:** Uses a custom `SlowDoubleTapGestureRecognizer` with a generous **0.8-second** tap interval and a **45pt** radius, making one-handed use effortless.
 * **Swipe Protection:** Automatically ignores touches that move more than **15pt**, ensuring normal scrolling, notifications, and swipe gestures remain unaffected.
-* **Clean Lock Screen UI:** Automatically hides the `"Swipe up to unlock"` / `"Press home to unlock"` (`SBUICallToActionLabel`) text for a cleaner, minimal aesthetic.
 * **Non-Intrusive:** Designed to work alongside existing Lock Screen gestures without blocking or delaying touches.
 
 ## Compatibility

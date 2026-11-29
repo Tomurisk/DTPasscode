@@ -129,17 +129,3 @@ shouldRecognizeSimultaneouslyWithGestureRecognizer:(UIGestureRecognizer *)otherG
 }
 
 %end
-
-%hook SBUICallToActionLabel
-
-- (void)didMoveToWindow {
-    %orig;
-    self.hidden = YES;
-}
-
-- (void)layoutSubviews {
-    %orig;
-    self.hidden = YES;
-}
-
-%end
